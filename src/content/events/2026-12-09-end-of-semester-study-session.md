@@ -1,7 +1,7 @@
 ---
 title: End-of-semester study session
-date: 2026-12-08T14:00:00-05:00
-endDate: 2026-12-08T16:00:00-05:00
+date: 2026-12-09T14:00:00-05:00
+endDate: 2026-12-09T16:00:00-05:00
 location: TBD
 type: study
 tentative: true
