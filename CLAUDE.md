@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Website for Brown's Computational Neuroscience Departmental Undergraduate Group (DUG). Aida leads the club; the site is part of a full brand redesign. Co-leaders: Ah-Young, Nhi, Cal, Tiger.
+Website for Brown's Computational Neuroscience Departmental Undergraduate Group (DUG). Aida leads the club; the site is part of a full brand redesign. Co-leaders: Nhi, Cal, Tiger. Alumni: Ah-Young (former President, `alumni: true`).
 
 - Production URL: https://www.browncompneuro.com (the old site there is being replaced)
 - Substack: https://substack.com/@browncompneurodugnewsletter — RSS at https://browncompneurodugnewsletter.substack.com/feed

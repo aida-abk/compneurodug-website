@@ -8,7 +8,9 @@ import Button from '../components/ui/Button.astro';
 import { getMembers } from '../lib/members';
 import { SITE } from '../lib/site';
 
-const members = await getMembers();
+const all = await getMembers();
+const members = all.filter((m) => !m.data.alumni);
+const alumni = all.filter((m) => m.data.alumni);
 ---
 
 <BaseLayout title="Board members" description={`The students who run the ${SITE.name.standard} at Brown.`}>
@@ -23,6 +25,17 @@ const members = await getMembers();
       {members.map((member) => <MemberCard member={member} />)}
     </ul>
   </section>
+
+  {
+    alumni.length > 0 && (
+      <section aria-labelledby="alumni-heading" id="alumni" class="container-page pb-16 md:pb-24">
+        <h2 id="alumni-heading" class="label text-muted">Alumni</h2>
+        <ul class="mt-8 grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-3 lg:grid-cols-5">
+          {alumni.map((member) => <MemberCard member={member} />)}
+        </ul>
+      </section>
+    )
+  }
 
   <section aria-labelledby="dug-heading" class="border-t border-rule bg-surface py-20 md:py-28">
     <div class="container-page grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-6">

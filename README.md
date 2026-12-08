@@ -22,7 +22,7 @@ To add a new item, open any existing file in the same folder, copy its contents,
 
 | What | Where | Notes |
 |---|---|---|
-| Team members | `src/content/members/` | One file per person. `order` sets the position on the page (lower = first). |
+| Team members | `src/content/members/` | One file per person. `order` sets the position on the page (lower = first). Add `alumni: true` to move someone to the Alumni list (their email is hidden). |
 | Team photos | `src/assets/team/` | Square JPGs. Point to one from the member file with `photo: ../../assets/team/name.jpg`. |
 | Resource links | `src/content/resources/` | `category` is one of `concentration`, `advising`, `courses`, `research`, `reading`. Keep `summary` to a few words. |
 | Guides (long pages) | `src/content/guides/` | Written in Markdown. The file name becomes the address: `my-guide.md` → `/resources/my-guide`. |

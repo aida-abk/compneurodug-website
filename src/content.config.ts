@@ -66,6 +66,8 @@ const members = defineCollection({
       pronouns: z.string().optional(),
       concentration: z.string().optional(),
       year: z.number().int().optional(),
+      // Former board members: listed under Alumni on the Board page, without email.
+      alumni: z.boolean().default(false),
       draft: z.boolean().default(false),
     }),
 });
