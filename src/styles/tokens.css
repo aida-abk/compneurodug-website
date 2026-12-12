@@ -27,6 +27,10 @@
   --dug-font-serif: 'Young Serif', 'Young Serif Fallback', Georgia, serif;
   --dug-font-sans: 'Hanken Grotesk Variable', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, sans-serif;
   --dug-font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  /* Small caps for the DUG's descriptor line only (hero and logo lockup).
+     Chosen Dec 2026 over DM Mono. Write the text in title case: the font
+     draws the small caps, so never add `uppercase`. */
+  --dug-font-caps: 'Alegreya Sans SC', 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
 
   /* ---- Type scale: Web (mobile values first, desktop below) ----
    * Figma "DUG / Web Desktop / …". Sizes in rem (16px base).
@@ -58,12 +62,17 @@
   --dug-label-leading: 1rem; /* 16 */
   --dug-label-tracking: 0.12em;
 
+  --dug-descriptor-size: 1.125rem; /* 18 */
+  --dug-descriptor-leading: 1.5rem; /* 24 */
+  --dug-descriptor-tracking: 0.04em;
+
   /* Logo lockup type (from Logo / Lockup, scaled for the web header) */
   --dug-lockup-name-size: 1.25rem; /* 20 */
   --dug-lockup-name-leading: 1.5rem; /* 24 */
   --dug-lockup-name-tracking: -0.01em;
-  --dug-lockup-sub-size: 0.625rem; /* 10 */
-  --dug-lockup-sub-leading: 0.875rem; /* 14 */
+  --dug-lockup-sub-size: 0.8125rem; /* 13 */
+  --dug-lockup-sub-leading: 0.9375rem; /* 15 */
+  --dug-lockup-sub-tracking: 0.03em;
 
   --dug-weight-regular: 400;
   --dug-weight-medium: 500;

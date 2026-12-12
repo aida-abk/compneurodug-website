@@ -47,6 +47,7 @@
   --font-serif: var(--dug-font-serif);
   --font-sans: var(--dug-font-sans);
   --font-mono: var(--dug-font-mono);
+  --font-caps: var(--dug-font-caps);
 
   --font-weight-*: initial;
   --font-weight-regular: var(--dug-weight-regular);
@@ -72,12 +73,15 @@
   --text-label: var(--dug-label-size);
   --text-label--line-height: var(--dug-label-leading);
   --text-label--letter-spacing: var(--dug-label-tracking);
+  --text-descriptor: var(--dug-descriptor-size);
+  --text-descriptor--line-height: var(--dug-descriptor-leading);
+  --text-descriptor--letter-spacing: var(--dug-descriptor-tracking);
   --text-lockup-name: var(--dug-lockup-name-size);
   --text-lockup-name--line-height: var(--dug-lockup-name-leading);
   --text-lockup-name--letter-spacing: var(--dug-lockup-name-tracking);
   --text-lockup-sub: var(--dug-lockup-sub-size);
   --text-lockup-sub--line-height: var(--dug-lockup-sub-leading);
-  --text-lockup-sub--letter-spacing: var(--dug-label-tracking);
+  --text-lockup-sub--letter-spacing: var(--dug-lockup-sub-tracking);
 
   --spacing: var(--dug-spacing);
   --spacing-nav: var(--dug-nav-height);
